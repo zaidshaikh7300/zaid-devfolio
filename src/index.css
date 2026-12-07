@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Theme Variables */
+:root {
+  font-family: "Inter", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark Theme */
+:root,
+:root[data-theme="dark"] {
+  --bg: #080b14;
+  --card: #111827;
+  --nav-bg: rgba(8, 11, 20, 0.85);
+  --text: #ffffff;
+  --muted: #9ca3af;
+  --border: rgba(148, 163, 184, 0.15);
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --nav-bg: rgba(248, 250, 252, 0.9);
+  --text: #111827;
+  --muted: #64748b;
+  --border: rgba(15, 23, 42, 0.12);
+}
+
+/* Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    transition:
+      background 0.3s ease,
+      color 0.3s ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Space Grotesk", sans-serif;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  ::selection {
+    background: #00d4ff;
+    color: #5f7fe1;
+  }
+}
